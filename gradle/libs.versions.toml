@@ -1,5 +1,5 @@
 [versions]
-axion-release = "1.21.4"
+axion-release = "1.21.5"
 binary-compatibility-validator = "0.18.2"
 bouncycastle = "1.87"
 commons-lang3 = "3.22.0"
